@@ -1,0 +1,231 @@
+@import 'tailwindcss';
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family:
+    Inter,
+    'Segoe UI',
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    'Open Sans',
+    'Helvetica Neue',
+    sans-serif;
+  background: #eef7ff;
+  color: #1e293b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.bubble {
+  position: absolute;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 30% 30%, #b3dcff, #d9edff 60%);
+  opacity: 0.55;
+  animation: float 7s ease-in-out infinite;
+}
+
+.bubble:nth-child(odd) {
+  animation-duration: 9s;
+}
+
+.bubble:nth-child(3n) {
+  animation-duration: 11s;
+  opacity: 0.45;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+.avatar-ring {
+  display: grid;
+  place-items: center;
+  border-radius: 9999px;
+  overflow: hidden;
+  border: 3px solid #42c5df;
+  box-shadow:
+    0 0 0 8px rgba(66, 197, 223, 0.15),
+    0 18px 40px rgba(46, 112, 147, 0.18);
+  background: #f6fdff;
+}
+
+.avatar-inner {
+  display: flex;
+  height: calc(100% - 24px);
+  width: calc(100% - 24px);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  overflow: hidden;
+  border: 2px dashed rgba(36, 123, 160, 0.28);
+  background: linear-gradient(145deg, #ffffff, #e4f7ff);
+}
+
+.avatar-photo {
+  height: 100%;
+  width: 100%;
+  border-radius: 9999px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.floating-tag {
+  position: absolute;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 0.35rem 0.55rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #0f6282;
+  box-shadow: 0 6px 14px rgba(44, 125, 160, 0.2);
+}
+
+.chip-wrap {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  border-radius: 16px;
+  border: 1px solid rgba(123, 197, 219, 0.25);
+  background: rgba(255, 255, 255, 0.75);
+  padding: 0.75rem;
+}
+
+.tech-chip {
+  border-radius: 9999px;
+  border: 1px solid #d2eaf5;
+  background: white;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #3a5664;
+}
+
+.soft-card {
+  border-radius: 18px;
+  border: 1px solid #dff0f7;
+  background: white;
+  box-shadow: 0 12px 32px rgba(72, 126, 161, 0.09);
+}
+
+.avatar-center {
+  display: grid;
+  height: 9rem;
+  width: 9rem;
+  place-items: center;
+  border-radius: 9999px;
+  border: 3px solid #6fd0e8;
+  background: linear-gradient(140deg, #ffffff, #e2f6ff);
+  box-shadow: 0 10px 24px rgba(70, 149, 190, 0.2);
+}
+
+.language-card {
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  border: 1px solid #dceff8;
+  background: white;
+  padding: 1.2rem 0.8rem;
+  box-shadow: 0 10px 20px rgba(61, 122, 160, 0.08);
+}
+
+.language-ring {
+  display: grid;
+  place-items: center;
+  height: 102px;
+  width: 102px;
+  border-radius: 9999px;
+  border: 5px solid #d9eff8;
+  background:
+    radial-gradient(circle at center, white 57%, transparent 58%),
+    conic-gradient(#39bad8 0 280deg, #d9eff8 281deg 360deg);
+}
+
+.btn-primary,
+.btn-outline,
+.btn-secondary {
+  border-radius: 9999px;
+  padding: 0.7rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  border: 1px solid #11b9dc;
+  background: #11c4e8;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: #08afcf;
+}
+
+.btn-outline {
+  border: 1px solid #9fd9ea;
+  background: #ffffff;
+  color: #0f647f;
+}
+
+.btn-outline:hover {
+  border-color: #38b5d5;
+  color: #0990b2;
+}
+
+.btn-secondary {
+  border: 1px solid #8dcce0;
+  background: rgba(255, 255, 255, 0.9);
+  color: #0f647f;
+}
+
+.btn-secondary:hover {
+  border-color: #31b1d1;
+}
+
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-weight: 600;
+  color: #3b5563;
+}
+
+.contact-link:hover {
+  color: #0e789a;
+}
+
+.form-input {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #cae6f1;
+  background: #ffffff;
+  padding: 0.75rem 0.9rem;
+  color: #1e293b;
+  outline: none;
+}
+
+.form-input:focus {
+  border-color: #2ab7d8;
+  box-shadow: 0 0 0 3px rgba(42, 183, 216, 0.15);
+}
+
+@media (max-width: 767px) {
+  .chip-wrap {
+    justify-content: center;
+  }
+}
